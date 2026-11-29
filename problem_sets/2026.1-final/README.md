@@ -5,19 +5,12 @@
 **Format:** Individual, written
 
 Read the case study [Suki Wholesale](Case_Suki_Wholesale.md). Design the
-application's persistence layer using **two or more databases**, chosen from the
-databases covered in this course:
+application's persistence layer using **polyglot persistence**: two or more
+databases, each serving the access patterns it handles best.
 
-| Database | Covered in |
-|---|---|
-| MongoDB | Lectures and labs (modules 03–08) |
-| DynamoDB | Lectures and labs (modules 09–11) |
-| Apache Cassandra | Final project report (chat history) |
-| Neo4j | Final project report (fraud ring detection) |
-| Apache CouchDB | Final project report (academic enrollment, offline sync) |
-| Redis | Final project report (shopping cart) |
-| OpenSearch | Final project report (ecommerce product search) |
-| Weaviate | Final project report (course study assistant) |
+Any database is allowed, whether or not it was covered in class. If you
+choose one the class has not seen, briefly explain how it organizes data, how
+it is queried, and how it replicates, and cite its documentation.
 
 You decide how many databases to use, which ones, and which access patterns each
 one serves. There is no required combination and no single correct answer.
@@ -159,8 +152,8 @@ are not graded. Include:
 - **Formatting:** double-spaced, Times New Roman 12 pt, 1-inch margins.
 - Content past the fourth page of the design paper is not graded.
 - The appendix does not count toward the page limit.
-- **Two or more databases**, all from the table above. Your design paper must
-  cover every access pattern, including the ones you do not implement.
+- **Two or more databases** of your choice. Your design paper must cover every
+  access pattern, including the ones you do not implement.
 - Your implementation must use at least two of the databases in your design,
   including the system of record for orders.
 - Run your code on your own machine or VM. Local or free-tier cloud instances
